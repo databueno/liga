@@ -67,4 +67,5 @@ Carlos-Fernando (3 dic): 0-2
 Javier-JA (3 dic): 1-1
 Fernando-Javier (6 dic): 2-0
 Carlos-Javier (8 dic): 1-1
+Carlos-Fernando (12 dic): 0-2
 
